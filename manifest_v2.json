@@ -1,0 +1,30 @@
+{
+  "item": {
+    "id": "979815003476",
+    "restype": "watchface",
+    "name": "终末地风格表盘",
+    "description": "一张白纸底、等高线纹理的极简表盘，参考《明日方舟：终末地》的视觉语言设计。\n\n左侧一列是时 / 分 / 秒，大字右对齐、前导零补位；右侧一列从上到下是心率、卡路里、步数，带 01/02/03 编号与中文标注；中间是一条竖向频谱线，右端对齐、随机掺入几条黄色；秒数下方压着一个几何装饰标记。底部是电量百分比与雪佛龙刻度条。\n\n采用固件原生 .bin 格式，不依赖 Lua 运行时，因此可以承载整屏位图背景，功耗与原生表盘一致。\n\n适配：小米手环 11（212×520 胶囊屏）。",
+    "preview": [
+      "media/preview-1.png",
+      "media/preview-2.png",
+      "media/preview-3.png"
+    ],
+    "icon": "media/icon.png",
+    "cover": "media/cover.png",
+    "author": [
+      {
+        "name": "yunguangyao",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb11": {
+      "version": "2.4.0",
+      "file_name": "downloads/Endfield-Band11.bin",
+      "versionCode": 132096
+    }
+  },
+  "ext": {}
+}
