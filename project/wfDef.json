@@ -1,0 +1,266 @@
+{
+  "name": "Endfield",
+  "id": "741699109",
+  "previewImg": "preview",
+  "faceStyleCount": 1,
+  "faces": [
+    {
+      "name": "样式1",
+      "imageDir": "images",
+      "elements": [
+        {
+          "type": "element",
+          "x": 0,
+          "y": 0,
+          "image": "image_0001"
+        },
+        {
+          "type": "widge_dignum",
+          "x": 89,
+          "y": 136,
+          "dataSrc": "081102",
+          "showCount": 2,
+          "spacing": -12,
+          "align": 0,
+          "showZero": true,
+          "imageList": [
+            "imagelist_0000_0000",
+            "imagelist_0000_0001",
+            "imagelist_0000_0002",
+            "imagelist_0000_0003",
+            "imagelist_0000_0004",
+            "imagelist_0000_0005",
+            "imagelist_0000_0006",
+            "imagelist_0000_0007",
+            "imagelist_0000_0008",
+            "imagelist_0000_0009"
+          ]
+        },
+        {
+          "type": "widge_dignum",
+          "x": 89,
+          "y": 198,
+          "dataSrc": "101102",
+          "showCount": 2,
+          "spacing": -12,
+          "align": 0,
+          "showZero": true,
+          "imageList": [
+            "imagelist_0000_0000",
+            "imagelist_0000_0001",
+            "imagelist_0000_0002",
+            "imagelist_0000_0003",
+            "imagelist_0000_0004",
+            "imagelist_0000_0005",
+            "imagelist_0000_0006",
+            "imagelist_0000_0007",
+            "imagelist_0000_0008",
+            "imagelist_0000_0009"
+          ]
+        },
+        {
+          "type": "widge_dignum",
+          "x": 89,
+          "y": 260,
+          "dataSrc": "181102",
+          "showCount": 2,
+          "spacing": -12,
+          "align": 0,
+          "showZero": true,
+          "imageList": [
+            "imagelist_0000_0000",
+            "imagelist_0000_0001",
+            "imagelist_0000_0002",
+            "imagelist_0000_0003",
+            "imagelist_0000_0004",
+            "imagelist_0000_0005",
+            "imagelist_0000_0006",
+            "imagelist_0000_0007",
+            "imagelist_0000_0008",
+            "imagelist_0000_0009"
+          ]
+        },
+        {
+          "type": "widge_dignum",
+          "x": 201,
+          "y": 152,
+          "dataSrc": "082203",
+          "showCount": 3,
+          "spacing": -6,
+          "align": 0,
+          "showZero": false,
+          "imageList": [
+            "imagelist_0002_0000",
+            "imagelist_0002_0001",
+            "imagelist_0002_0002",
+            "imagelist_0002_0003",
+            "imagelist_0002_0004",
+            "imagelist_0002_0005",
+            "imagelist_0002_0006",
+            "imagelist_0002_0007",
+            "imagelist_0002_0008",
+            "imagelist_0002_0009"
+          ]
+        },
+        {
+          "type": "widge_dignum",
+          "x": 201,
+          "y": 242,
+          "dataSrc": "082304",
+          "showCount": 4,
+          "spacing": -6,
+          "align": 0,
+          "showZero": false,
+          "imageList": [
+            "imagelist_0002_0000",
+            "imagelist_0002_0001",
+            "imagelist_0002_0002",
+            "imagelist_0002_0003",
+            "imagelist_0002_0004",
+            "imagelist_0002_0005",
+            "imagelist_0002_0006",
+            "imagelist_0002_0007",
+            "imagelist_0002_0008",
+            "imagelist_0002_0009"
+          ]
+        },
+        {
+          "type": "widge_dignum",
+          "x": 201,
+          "y": 330,
+          "dataSrc": "082105",
+          "showCount": 5,
+          "spacing": -6,
+          "align": 0,
+          "showZero": false,
+          "imageList": [
+            "imagelist_0002_0000",
+            "imagelist_0002_0001",
+            "imagelist_0002_0002",
+            "imagelist_0002_0003",
+            "imagelist_0002_0004",
+            "imagelist_0002_0005",
+            "imagelist_0002_0006",
+            "imagelist_0002_0007",
+            "imagelist_0002_0008",
+            "imagelist_0002_0009"
+          ]
+        },
+        {
+          "type": "widge_dignum",
+          "x": 98,
+          "y": 88,
+          "dataSrc": "081202",
+          "showCount": 4,
+          "spacing": -6,
+          "align": 0,
+          "showZero": false,
+          "imageList": [
+            "imagelist_0002_0000",
+            "imagelist_0002_0001",
+            "imagelist_0002_0002",
+            "imagelist_0002_0003",
+            "imagelist_0002_0004",
+            "imagelist_0002_0005",
+            "imagelist_0002_0006",
+            "imagelist_0002_0007",
+            "imagelist_0002_0008",
+            "imagelist_0002_0009"
+          ]
+        },
+        {
+          "type": "widge_dignum",
+          "x": 139,
+          "y": 88,
+          "dataSrc": "101202",
+          "showCount": 2,
+          "spacing": -6,
+          "align": 0,
+          "showZero": false,
+          "imageList": [
+            "imagelist_0002_0000",
+            "imagelist_0002_0001",
+            "imagelist_0002_0002",
+            "imagelist_0002_0003",
+            "imagelist_0002_0004",
+            "imagelist_0002_0005",
+            "imagelist_0002_0006",
+            "imagelist_0002_0007",
+            "imagelist_0002_0008",
+            "imagelist_0002_0009"
+          ]
+        },
+        {
+          "type": "widge_dignum",
+          "x": 180,
+          "y": 88,
+          "dataSrc": "181202",
+          "showCount": 2,
+          "spacing": -6,
+          "align": 0,
+          "showZero": false,
+          "imageList": [
+            "imagelist_0002_0000",
+            "imagelist_0002_0001",
+            "imagelist_0002_0002",
+            "imagelist_0002_0003",
+            "imagelist_0002_0004",
+            "imagelist_0002_0005",
+            "imagelist_0002_0006",
+            "imagelist_0002_0007",
+            "imagelist_0002_0008",
+            "imagelist_0002_0009"
+          ]
+        },
+        {
+          "type": "widge_dignum",
+          "x": 118,
+          "y": 470,
+          "dataSrc": "084103",
+          "showCount": 3,
+          "spacing": -6,
+          "align": 0,
+          "showZero": false,
+          "imageList": [
+            "imagelist_0002_0000",
+            "imagelist_0002_0001",
+            "imagelist_0002_0002",
+            "imagelist_0002_0003",
+            "imagelist_0002_0004",
+            "imagelist_0002_0005",
+            "imagelist_0002_0006",
+            "imagelist_0002_0007",
+            "imagelist_0002_0008",
+            "imagelist_0002_0009"
+          ]
+        },
+        {
+          "type": "widge_imagelist",
+          "x": 164,
+          "y": 62,
+          "dataSrc": "2012",
+          "imageList": [
+            "imagelist_0003_0000",
+            "imagelist_0003_0001",
+            "imagelist_0003_0002",
+            "imagelist_0003_0003",
+            "imagelist_0003_0004",
+            "imagelist_0003_0005",
+            "imagelist_0003_0006"
+          ],
+          "imageIndexList": []
+        }
+      ],
+      "imageDefs": [
+        1
+      ],
+      "imageListDefs": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "extraProp9": []
+    }
+  ]
+}

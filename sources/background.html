@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<style>
+  @font-face{
+    font-family:"Saira";
+    src:url("../endfield-ui-skill-main/templates/flutter/fonts/Saira.ttf") format("truetype-variations");
+    font-weight:100 900; font-stretch:50% 125%; font-display:block;
+  }
+  :root{ --cn:"Microsoft YaHei","Noto Sans SC","PingFang SC",sans-serif; }
+  html,body{margin:0;padding:0;background:#F4F4F2}
+  .face{position:relative;width:212px;height:520px;overflow:hidden;
+    --paper:#F4F4F2; --ink:#161616; --ink2:#5C5C5C; --rule:#D9D9D6; --chip:#E4E4E0;
+    --signal:#FFFA00; --on-signal:#161616;
+    background:var(--paper);color:var(--ink);
+    font-family:Saira,"Bahnschrift",var(--cn)}
+
+  .contour{position:absolute;pointer-events:none;user-select:none;
+            background-repeat:no-repeat;background-position:center;background-size:100% 100%}
+  .contour.c1{left:-64px;top:-30px;width:260px;height:195px;opacity:.30;background-image:url(../endfield-ui-skill-main/assets/contours/contour-a.svg)}
+  .contour.c2{right:-70px;bottom:-56px;width:260px;height:195px;opacity:.30;transform:rotate(180deg);background-image:url(../endfield-ui-skill-main/assets/contours/contour-b.svg)}
+  .contour.c3{left:-30px;top:112px;width:272px;height:272px;opacity:.16;background-image:url(../endfield-ui-skill-main/assets/contours/contour-b.svg)}
+  .contour.c4{left:-46px;bottom:52px;width:250px;height:250px;opacity:.15;transform:rotate(180deg);background-image:url(../endfield-ui-skill-main/assets/contours/contour-a.svg)}
+
+  .tri{position:absolute;left:14px;right:14px;top:50px;height:3px;display:grid;grid-template-columns:repeat(3,1fr)}
+  .tri i:nth-child(1){background:#FF00F0}
+  .tri i:nth-child(2){background:var(--signal)}
+  .tri i:nth-child(3){background:#00FFA2}
+
+  .ring{position:absolute;left:28px;top:190px;width:156px;height:156px}
+  .ring path{fill:none;stroke-width:2.5;stroke-linecap:butt}
+  .ring .seg-black{stroke:var(--ink)}
+  .ring .seg-yellow{stroke:var(--signal)}
+
+  .eb{font-family:Saira,"Bahnschrift",var(--cn);font-size:10.5px;line-height:1.35;
+      letter-spacing:.14em;text-transform:uppercase;font-stretch:125%;font-weight:600;color:var(--ink2)}
+  .cn{font-family:var(--cn);font-size:12px;font-weight:700;color:var(--ink2);line-height:1.15}
+
+  .sat{position:absolute;width:92px;display:flex;flex-direction:column;gap:0}
+  .sat .h{display:flex;align-items:baseline;gap:4px}
+  .sat .n{font-size:9.5px;letter-spacing:.1em;color:var(--ink2);font-variant-numeric:tabular-nums;
+          font-stretch:125%;font-weight:600}
+  .sat.right{align-items:flex-end;text-align:right}
+  .sat.right .h{flex-direction:row-reverse}
+  .sat.top-left{left:14px;top:122px}
+  .sat.top-right{right:14px;top:122px}
+  .sat.below{left:50%;transform:translateX(-50%);top:348px;align-items:center;text-align:center}
+  .sat.below .h{justify-content:center}
+
+  .cnl{position:absolute;width:92px;font-family:var(--cn);font-size:12px;font-weight:700;
+        color:#5C5C5C;line-height:1.1}
+  .cnl.l{left:14px;top:168px}
+  .cnl.r{right:14px;top:168px;text-align:right}
+  .cnl.c{left:50%;transform:translateX(-50%);top:392px;text-align:center}
+
+
+  .sat.g1,.sat.g2,.sat.g3{right:14px;width:104px;text-align:right;align-items:flex-end}
+  .sat.g1{top:132px} .sat.g2{top:222px} .sat.g3{top:312px}
+  .sat.g1 .h,.sat.g2 .h,.sat.g3 .h{flex-direction:row-reverse}
+  .cnl.g1,.cnl.g2,.cnl.g3{right:14px;width:104px;text-align:right}
+  .cnl.g1{top:182px} .cnl.g2{top:272px} .cnl.g3{top:362px}
+  .power{position:absolute;left:14px;right:14px;top:410px}
+  .power .eb{font-size:11px}
+  .power .eb::before{content:"// ";letter-spacing:0}
+  .power .ft{display:flex;justify-content:space-between;margin-top:6px;
+             font-size:11px;letter-spacing:.12em;color:var(--ink2);font-stretch:125%}
+</style></head>
+<body>
+<div class="face">
+  <div class="contour c3"></div>
+  <div class="contour c4"></div>
+  <div class="contour c1"></div>
+  <div class="contour c2"></div>
+
+  <div class="tri"><i></i><i></i><i></i></div>
+
+  <div class="sat g1"><div class="h"><span class="n">01</span><span class="eb">Bpm</span></div></div>
+  <div class="cnl g1">心率</div>
+
+  <div class="sat g2"><div class="h"><span class="n">02</span><span class="eb">Kcal</span></div></div>
+  <div class="cnl g2">卡路里</div>
+
+  <div class="sat g3"><div class="h"><span class="n">03</span><span class="eb">Steps</span></div></div>
+  <div class="cnl g3">步数</div>
+
+  <div class="power">
+    <div class="eb">Power</div>
+    <div class="ft"><span>剩余电量</span><span>BAND 11</span></div>
+  </div>
+</div>
+</body></html>
+
+
+
+
+

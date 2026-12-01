@@ -1,0 +1,47 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+  @font-face{
+    font-family:"Saira";
+    src:url("../endfield-ui-skill-main/templates/flutter/fonts/Saira.ttf") format("truetype-variations");
+    font-weight:100 900; font-stretch:50% 125%; font-display:block;
+  }
+  html,body{margin:0;padding:0;background:transparent;width:2640px;height:230px}
+  .g{position:absolute;color:#161616;font-family:Saira;font-weight:800;
+     text-align:center;overflow:visible}
+  .t{height:44px;line-height:44px;font-size:44px;font-stretch:108%;letter-spacing:0}
+  .x{height:50px;line-height:50px;font-size:50px;font-stretch:108%;letter-spacing:0}
+  .m{height:30px;line-height:30px;font-size:30px;font-stretch:110%;letter-spacing:0}
+  .v{height:23px;line-height:23px;font-size:23px;font-stretch:112%}
+  .w{height:15px;line-height:15px;font-size:9px;letter-spacing:.12em;font-stretch:125%;
+     background:#FFFA00;color:#161616}
+</style></head>
+<body>
+<script>
+const NS = 'div';
+function cell(cls, left, top, w, text, extra=''){
+  const d = document.createElement(NS);
+  d.className = cls;
+  d.style.left = left+'px'; d.style.top = top+'px'; d.style.width = w+'px';
+  d.style.cssText += extra;
+  if (text !== undefined) d.innerHTML = text;
+  document.body.appendChild(d);
+  return d;
+}
+// 大号时间 50px：42 宽格
+for(let i=0;i<10;i++) cell('g x', i*42, 170, 42, i);
+// 时间 44px：37 宽格
+for(let i=0;i<10;i++) cell('g t', i*37, 0, 37, i);
+// 中号 30px：26 宽格
+for(let i=0;i<10;i++) cell('g m', i*26, 52, 26, i);
+// 数值 23px：21 宽格
+for(let i=0;i<10;i++) cell('g v', i*21, 90, 21, i);
+// 星期标签 9px
+['SUN','MON','TUE','WED','THU','FRI','SAT'].forEach((s,i)=>cell('g w', i*40, 124, 38, s));
+// 标点
+cell('g t', 380, 0, 14, ':');
+cell('g m', 300, 52, 10, ':');
+cell('g v', 220, 90, 9, ',');
+cell('g v', 240, 90, 22, '%');
+</script>
+</body></html>
