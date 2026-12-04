@@ -1,6 +1,6 @@
 {
   "name": "Endfield",
-  "id": "741699109",
+  "id": "741699110",
   "previewImg": "preview",
   "faceStyleCount": 1,
   "faces": [
@@ -154,7 +154,7 @@
           "showCount": 4,
           "spacing": -6,
           "align": 0,
-          "showZero": false,
+          "showZero": true,
           "imageList": [
             "imagelist_0002_0000",
             "imagelist_0002_0001",
@@ -176,7 +176,7 @@
           "showCount": 2,
           "spacing": -6,
           "align": 0,
-          "showZero": false,
+          "showZero": true,
           "imageList": [
             "imagelist_0002_0000",
             "imagelist_0002_0001",
@@ -198,7 +198,7 @@
           "showCount": 2,
           "spacing": -6,
           "align": 0,
-          "showZero": false,
+          "showZero": true,
           "imageList": [
             "imagelist_0002_0000",
             "imagelist_0002_0001",
